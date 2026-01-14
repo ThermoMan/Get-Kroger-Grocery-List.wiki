@@ -17,7 +17,7 @@ Description is reversed with size on right and package count on left.<br>
 <img width="651" height="178" alt="Case 3" src="https://github.com/user-attachments/assets/98517b44-a84d-441d-84e5-3fff9c82df0a" />
 
 ### Case 4
-Typo in size:
+Typo in units:
 * "FO" instead of "fl oz"
 * "OZA" instead of "fl oz"
 <img width="653" height="325" alt="Case 4" src="https://github.com/user-attachments/assets/2d304b84-2898-4b38-890f-c08a93509be3" />
