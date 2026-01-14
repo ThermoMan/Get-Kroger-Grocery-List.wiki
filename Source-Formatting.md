@@ -1,4 +1,4 @@
-## Rule 1 in programming.  Never trust user input.**
+## Rule 1 in programming.  Never trust user input.
 
 [![Exploits of a Mom](https://imgs.xkcd.com/comics/exploits_of_a_mom.png)](https://xkcd.com/327/)
 
