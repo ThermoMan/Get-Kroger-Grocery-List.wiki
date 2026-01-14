@@ -1,6 +1,6 @@
 Rule 1 in programming.  Never trust user input.
 
-![alt](https://imgs.xkcd.com/comics/exploits_of_a_mom.png)
+[![alt](https://imgs.xkcd.com/comics/exploits_of_a_mom.png)](https://xkcd.com/327/)
 
 
 ### Case 1
