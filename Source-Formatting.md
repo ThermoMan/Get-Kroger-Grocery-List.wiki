@@ -1,8 +1,10 @@
-Rule 1 in programming.  Never trust user input.
+**Rule 1 in programming.  Never trust user input.**
 
-[![alt](https://imgs.xkcd.com/comics/exploits_of_a_mom.png)](https://xkcd.com/327/)
+[![Exploits of a Mom](https://imgs.xkcd.com/comics/exploits_of_a_mom.png)](https://xkcd.com/327/)
 
+<br><br><br>
 
+_Outlines and underlines are fields read in.  Red is primary._
 ### Case 1
 Basic example.<br>
 <img width="639" height="163" alt="Case 2" src="https://github.com/user-attachments/assets/027be576-7dfb-4e98-8060-3aaf7dfdf1b3" />
